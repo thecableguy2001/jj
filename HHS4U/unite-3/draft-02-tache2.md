@@ -1,0 +1,9 @@
+TVO ILC HHS4U Évaluation au service de l’apprentissage : Évaluation par des pairs – Organisateur graphique Tâche 2 Organisateur graphique Tâche 2 Évaluation au service de l’apprentissage : Préparer un plan de recherche Tâche 2 : Créer un plan de recherche Recherche secondaire Quelles sources vas-tu utiliser? 
+● Statistique Canada (ils ont des données sur les familles et les technologies) 
+● Des articles que je vais trouver sur Google Scholar 
+● Des rapports de l'UNICEF ou d'organisations qui étudient les jeunes 
+● Des articles de journaux comme La Presse ou Le Devoir s'ils parlent du sujet Recherche primaire Quelles méthodes de collecte de données vas-tu employer? (Comment vas-tu effectuer ta recherche primaire?) 
+● Je vais faire un questionnaire sur Google Forms et l'envoyer à des amis et à leur famille (anonyme) 
+● Je vais interviewer 2-3 personnes: mon frère, une amie, et un parent pour avoir les deux côtés 
+● Les questions seront du genre "Combien d'heures par jour t'es sur ton téléphone?" et "Est-ce que tes parents comprennent ce que tu fais en ligne?" 
+● Je vais aussi demander s'ils pensent que les réseaux sociaux aident ou nuisent à leur relation avec leurs parents Recherche secondaire Étapes de la collecte des données Dates : Chercher des sources sur internet et à la bibliothèque 1-2 jour Lire les articles et prendre des notes 1-2 jour Créer le questionnaire et le faire vérifier par quelqu'un 2-3 jour Envoyer le questionnaire et attendre les réponses 2-3 jour Faire les entrevues 2-3 jour Tout mettre ensemble et commencer à écrire 3-4 jour Droits d’auteur © 2019, Office de la télécommunication éducative de l’Ontario. Tous droits réservés. 1
